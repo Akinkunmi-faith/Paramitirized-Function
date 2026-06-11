@@ -1,3 +1,17 @@
-const dev = (student, age=0) => {
-    console.log(`My name is ${student} and i am ${age} years old`);  
+let display = document.getElementById("display");
+
+function press(value) {
+    display.value += value;
+}
+
+function clearDisplay() {
+    display.value = "";
+}
+
+function calculate() {
+    try {
+        display.value = eval(display.value);
+    } catch {
+        display.value = "Error";
+    }
 }
